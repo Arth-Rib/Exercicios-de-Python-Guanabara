@@ -1,0 +1,5 @@
+brasileirao = ("Flamengo", "Palmeiras", "Cruzeiro", "Fluminense", "Athletico-PR", "Bahia", "Atlético-MG", "Bragantino", "Santos", "Vasco da Gama", "São Paulo", "Coritiba", "EC Vitória", "Botafogo", "Grêmio", "Mirassol", "Corinthians", "Internacional", "Remo", "Chapecoense")
+print(f'Os 5 primeiros colocados:{brasileirao[:5]}')
+print(f'Os ultimos 4 colocados:{brasileirao[16:]}')
+print(f'O nome dos times em ordem alfabetica: {sorted(brasileirao)}')
+print(f'O Chapecoense entá na posição {brasileirao.index('Chapecoense')+1}')
