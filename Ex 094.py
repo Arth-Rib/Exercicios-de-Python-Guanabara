@@ -9,7 +9,10 @@ while True:
     sm += dados['idade']
     lista.append(dados.copy())
     dados.clear()
-    continuar = str(input('Continuar? [S/N]')).upper()
+    while True:
+        continuar = str(input('Continuar? [S/N]')).upper()
+        if continuar in 'SN':
+            break
     if continuar == 'N':
         break
 md = sm/c
